@@ -3,3 +3,6 @@ cea de-a doua pagina
 cu 
 #33 de idei
 ![](https://github.com/concertolog/prob/20160310.jpg)
+    <?php
+    nbla();
+    ?>
